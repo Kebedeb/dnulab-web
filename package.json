@@ -12,14 +12,14 @@
 		"publish": true
 	},
 	"dependencies": {
-		"hono": "4.11.1",
+		"hono": "^4.12.28",
 		"react": "19.2.1",
 		"react-dom": "19.2.1",
 		"react-markdown": "^10.1.0",
 		"remark-gfm": "^4.0.1"
 	},
 	"devDependencies": {
-		"@cloudflare/vite-plugin": "1.15.3",
+		"@cloudflare/vite-plugin": "^1.44.0",
 		"@eslint/js": "9.39.1",
 		"@types/node": "24.10.1",
 		"@types/react": "19.2.7",
